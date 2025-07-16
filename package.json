@@ -1,0 +1,36 @@
+{
+    "name": "parsify-api",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "next": "12.1.5",
+        "react": "18.0.0",
+        "react-dom": "18.0.0"
+    },
+    "devDependencies": {
+        "@types/micro": "^7.3.7",
+        "@types/micro-cors": "^0.1.2",
+        "@types/node": "17.0.24",
+        "@types/react": "18.0.5",
+        "@types/stripe": "^8.0.417",
+        "got": "^12.0.3",
+        "micro": "^9.3.4",
+        "micro-cors": "^0.1.1",
+        "stripe": "^8.217.0",
+        "typescript": "4.6.3",
+        "xo": "^0.48.0"
+    },
+    "xo": {
+        "rules": {
+            "node/prefer-global/process": "off",
+            "@typescript-eslint/no-unsafe-assignment": "off",
+            "@typescript-eslint/no-unsafe-call": "off"
+        }
+    }
+}

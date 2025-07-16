@@ -1,0 +1,170 @@
+/** @type {import('next').NextConfig} */
+module.exports = {
+	reactStrictMode: true,
+	async redirects() {
+		return [
+			{
+				source: '/',
+				destination: 'https://parsify.notion.site/Parsify-Desktop-Docs-d3e43f5d7689464f839ea7514cd30759',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/parsify',
+				destination: 'https://parsify.notion.site/Parsify-Desktop-Docs-d3e43f5d7689464f839ea7514cd30759',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/documentation',
+				destination: 'https://parsify.notion.site/Parsify-Desktop-Docs-d3e43f5d7689464f839ea7514cd30759',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/documentation/getting-started',
+				destination: 'https://parsify.notion.site/Getting-started-be7132e43e844bd88fe2ad48918b43d7',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/documentation/how-to-activate',
+				destination: 'https://parsify.notion.site/How-to-activate-68f2ebe2c3de48f982704fa5fc6daab6',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/documentation/common-license-issues',
+				destination: 'https://parsify.notion.site/Common-license-issues-8ed4df023c444e9c8bbaf7c50f21fb12',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/documentation/custom-units',
+				destination: 'https://parsify.notion.site/Custom-units-aa6b67ab7f4548d8a6aae283701df670',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/documentation/plugins',
+				destination: 'https://parsify.notion.site/Plugins-c2fa43a4ba2d4ff79cb419e345b5aa75',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/documentation/updating',
+				destination: 'https://parsify.notion.site/Auto-update-c188e113be9941ec94796d11651d17f8',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/documentation/troubleshooting',
+				destination: 'https://parsify.notion.site/Troubleshooting-53b1a660afe84384928ce15d2dd64155',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/customization',
+				destination: 'https://parsify.notion.site/Theme-dc4d62d9d2cd4deabc705369cacc2762',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/customization/appearance',
+				destination: 'https://parsify.notion.site/Theme-dc4d62d9d2cd4deabc705369cacc2762',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/development',
+				destination: 'https://parsify.notion.site/Parsify-Desktop-Docs-d3e43f5d7689464f839ea7514cd30759',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/development/introduction',
+				destination: 'https://parsify.notion.site/Introduction-9767e7cceab7478fac0c9dd64ecf8b04',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/development/basic-plugin',
+				destination: 'https://parsify.notion.site/Basic-plugin-9d48416c57874f31bf766f9ae37253f1',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/development/extending-the-plugin',
+				destination: 'https://parsify.notion.site/Extending-the-plugin-8373abd4db994dd88a2599c10f9b5cca',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/development/publishing',
+				destination: 'https://parsify.notion.site/Publishing-bb2b65cb3b0747dab23b7379185f5133',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/miscellaneous',
+				destination: 'https://parsify.notion.site/Parsify-Desktop-Docs-d3e43f5d7689464f839ea7514cd30759',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/miscellaneous/free-vs-activated',
+				destination: 'https://parsify.notion.site/Free-vs-Full-4dcd73146d7247f4b3927f2ad1b7f628',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/miscellaneous/comparison-with-similar-apps',
+				destination: 'https://parsify.notion.site/Similar-applications-317ab1d7c4ba4af58c210465359b1444',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/legal',
+				destination: 'https://parsify.notion.site/Parsify-Desktop-Docs-d3e43f5d7689464f839ea7514cd30759',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/legal/legal',
+				destination: 'https://parsify.notion.site/Governance-4d4c11f66d284518bd7e1c502d39ded4',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/legal/acknowledgements',
+				destination: 'https://parsify.notion.site/Acknowledgements-e2a8c58b662e4ee99707b390acd6c1d4',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/legal/acknowledgements/inspiration',
+				destination: 'https://parsify.notion.site/Acknowledgements-e2a8c58b662e4ee99707b390acd6c1d4',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/legal/acknowledgements/open-source',
+				destination: 'https://parsify.notion.site/Philanthropy-a137e9a31feb44319294278f3343931e',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/legal/support',
+				destination: 'https://parsify.notion.site/Contact-b52fbb275a974b159a7e5195d437be81',
+				permanent: true,
+				basePath: false,
+			},
+			{
+				source: '/legal/press',
+				destination: 'https://parsify.notion.site/Press-eba49290b31049a8b9ae559928cb4aba',
+				permanent: true,
+				basePath: false,
+			},
+		];
+	},
+};
