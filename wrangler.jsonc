@@ -1,0 +1,15 @@
+{
+	"$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+	"name": "docs-parsify-app",
+	"compatibility_date": "2025-05-27",
+	"workers_dev": false,
+	"preview_urls": false,
+	// Needs the proxied `docs` DNS record in the parsify.app zone.
+	"routes": [
+		{ "pattern": "docs.parsify.app/*", "zone_name": "parsify.app" }
+	],
+	"assets": {
+		"directory": "./public",
+		"not_found_handling": "404-page"
+	}
+}
